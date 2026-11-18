@@ -9,6 +9,8 @@ code: notes_affect_loan, description: Notes qui peuvent affecter le prêt
 code: Bcc, description: Aucun
 code: Cc, description: Aucun
 code: additional_id, description: Identifiant supplémentaire
+code: aiSuggestedTitlesHeader, description: Contenu généré par l'IA. La précision et la qualité peuvent varier.
+code: aiSuggestions, description: Suggestions générées par l'IA
 code: call_number, description: Cote
 code: can_picked_at, description: Peut être retiré à
 code: following_item_requested_on, description: L'exemplaire suivant, que vous avez demandé le

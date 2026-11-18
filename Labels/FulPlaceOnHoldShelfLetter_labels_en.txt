@@ -9,6 +9,8 @@ code: notes_affect_loan, description: Notes that may affect your loan
 code: Bcc, description: None
 code: Cc, description: None
 code: additional_id, description: Additional Id
+code: aiSuggestedTitlesHeader, description: AI-generated content. Accuracy and quality may vary
+code: aiSuggestions, description: AI Suggestions
 code: call_number, description: Call Number
 code: can_picked_at, description: can be picked up at 
 code: following_item_requested_on, description: The following item, which you requested on 

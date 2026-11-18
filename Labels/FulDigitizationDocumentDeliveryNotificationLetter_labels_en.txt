@@ -12,6 +12,8 @@ code: for_local_users, description: To access with Barcode/Password (enter barco
 code: max_num_of_views, description: The resource allows a maximum of
 code: Bcc, description: None
 code: Cc, description: None
+code: aiSuggestedTitlesHeader, description: AI-generated content. Accuracy and quality may vary
+code: aiSuggestions, description: AI Suggestions
 code: attached_are_the_urls, description: Attached are the URLs for the digital resources
 code: borrowing_terms, description: Borrowing terms
 code: citation_id, description: Citation ID

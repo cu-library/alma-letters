@@ -1,0 +1,7 @@
+code: addressFrom, description: votre.department@organisation.com
+code: author, description: Administrateur de Zone Réseau
+code: greetings, description: Cher administrateur,
+code: letterName, description: Nouveau message dans l'outil de communication
+code: message, description: Vous avez reçu un nouveau message et/ou une mise à jour d'un message existant. Veuillez vous connecter à votre Zone Réseau dans Alma et consulter le message dans l'outil de communication.
+code: sincerely, description: Cordialement
+code: subject, description: Nouveau message dans l'outil de communication

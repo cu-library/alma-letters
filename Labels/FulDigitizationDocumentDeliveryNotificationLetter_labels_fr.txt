@@ -12,6 +12,8 @@ code: for_local_users, description: Pour les utilisateurs LDAP/locaux
 code: max_num_of_views, description: Pour votre information, le nombre maximal de vues de la ressource est
 code: Bcc, description: Aucun
 code: Cc, description: Aucun
+code: aiSuggestedTitlesHeader, description: Contenu généré par l'IA. La précision et la qualité peuvent varier.
+code: aiSuggestions, description: Suggestions générées par l'IA
 code: attached_are_the_urls, description: Les URL des ressources numériques sont en pièce jointe
 code: borrowing_terms, description: Conditions d’emprunt
 code: citation_id, description: Identifiant de référence

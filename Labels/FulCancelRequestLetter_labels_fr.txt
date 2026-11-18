@@ -7,6 +7,8 @@ code: addressFrom, description:  library.services@carleton.ca
 code: Bcc, description: Aucun
 code: Cc, description: Aucun
 code: additional_person_name, description: Nom supplémentaire
+code: aiSuggestedTitlesHeader, description: Contenu généré par l'IA. La précision et la qualité peuvent varier.
+code: aiSuggestions, description: Suggestions générées par l'IA
 code: author, description: Auteur
 code: author_initials, description: Initiales de l'auteur
 code: call_number, description: Cote

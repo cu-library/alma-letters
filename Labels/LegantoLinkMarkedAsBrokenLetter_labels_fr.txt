@@ -1,0 +1,12 @@
+code: additional_info_1, description: EMPTY_STRING
+code: additional_info_2, description: EMPTY_STRING
+code: addressFrom, description: votre.département@organisation.com
+code: citation_id, description: Identifiant de référence
+code: item, description: Exemplaire :
+code: letterName, description: Le lien a été marqué comme défectueux dans Leganto
+code: list, description: Liste :
+code: no_availability, description: Aucune disponibilité pour cet exemplaire
+code: reported_file, description: Un problème concernant le fichier a été signalé
+code: reported_link, description: Un problème concernant le lien a été signalé
+code: subject, description: Un lien a été marqué comme défectueux dans Leganto
+code: view_in_leganto, description: Consulter dans Leganto

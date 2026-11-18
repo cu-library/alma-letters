@@ -7,6 +7,8 @@ code: addressFrom, description: libraryservices@cunet.carleton.ca
 code: Bcc, description: None
 code: Cc, description: None
 code: additional_person_name, description: Additional Person Name
+code: aiSuggestedTitlesHeader, description: AI-generated content. Accuracy and quality may vary
+code: aiSuggestions, description: AI Suggestions
 code: author, description: Author
 code: author_initials, description: Author Initials
 code: call_number, description: Call Number

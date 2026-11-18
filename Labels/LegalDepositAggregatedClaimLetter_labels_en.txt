@@ -1,0 +1,63 @@
+code: 490_series_statement, description: Series Statement
+code: 830_series_uniform_title, description: Series Uniform Title
+code: Bcc, description: None
+code: Cc, description: None
+code: Dear_Publisher, description: Dear Publisher
+code: additional_info_CO_line1, description: The issue/s listed below have not yet reached us. We would appreciate if you could supply at your earliest convenience. 
+code: additional_info_CO_line10, description: EMPTY_STRING
+code: additional_info_CO_line11, description: EMPTY_STRING
+code: additional_info_CO_line12, description: EMPTY_STRING
+code: additional_info_CO_line13, description: EMPTY_STRING
+code: additional_info_CO_line14, description: EMPTY_STRING
+code: additional_info_CO_line15, description: EMPTY_STRING
+code: additional_info_CO_line16, description: EMPTY_STRING
+code: additional_info_CO_line17, description: EMPTY_STRING
+code: additional_info_CO_line18, description: EMPTY_STRING
+code: additional_info_CO_line19, description: EMPTY_STRING
+code: additional_info_CO_line2, description: EMPTY_STRING
+code: additional_info_CO_line20, description: EMPTY_STRING
+code: additional_info_CO_line3, description: EMPTY_STRING
+code: additional_info_CO_line4, description: EMPTY_STRING
+code: additional_info_CO_line5, description: EMPTY_STRING
+code: additional_info_CO_line6, description: EMPTY_STRING
+code: additional_info_CO_line7, description: EMPTY_STRING
+code: additional_info_CO_line8, description: EMPTY_STRING
+code: additional_info_CO_line9, description: EMPTY_STRING
+code: additional_info_OT_line1, description: We have not received a reply to our request for the item/s below and we are concerned in case it has gone astray in the mail. 
+code: additional_info_OT_line10, description: EMPTY_STRING
+code: additional_info_OT_line2, description: If the items are unavailable, eg publication delayed, not published etc, please advise . 
+code: additional_info_OT_line3, description: EMPTY_STRING
+code: additional_info_OT_line4, description: EMPTY_STRING
+code: additional_info_OT_line5, description: EMPTY_STRING
+code: additional_info_OT_line6, description: EMPTY_STRING
+code: additional_info_OT_line7, description: EMPTY_STRING
+code: additional_info_OT_line8, description: EMPTY_STRING
+code: additional_info_OT_line9, description: EMPTY_STRING
+code: addressFrom, description: Your.Department@organization.com
+code: author, description: Author
+code: claim, description: Reminder Notice
+code: delivery_type, description: Delivery Type
+code: department, description: Acquisitions Department
+code: frequency, description: frequency
+code: last_received_date, description: Last Received Item Date
+code: letterName, description: Legal Deposit Reminder Notice
+code: letterName_CO, description: Legal Deposit Reminder Notice Serial  
+code: letterName_OT, description: Legal Deposit Reminder Notice Mono 
+code: material_type, description: Material type
+code: mms_id, description: MMS ID
+code: not_yet_arrived, description: Not yet arrived
+code: num_units_arrived, description: No. of Units Arrived
+code: num_units_ordered, description: No. of Units Ordered
+code: order_date, description: Order Date
+code: order_line_ref_num, description: Order Line Reference Number
+code: publication_date, description: Publication Date
+code: publication_place, description: Publication Place
+code: publication_sequence, description: Publication sequence
+code: publisher, description: Publisher
+code: sincerely, description: Sincerely
+code: subject, description: Legal Deposit Reminder Notice 
+code: title, description: Title
+code: title_id, description: Title id
+code: vendor_contact, description: Vendor Contact
+code: vendor_note, description: Vendor Note
+code: vendor_ref_num, description: Vendor Reference Number

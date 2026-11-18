@@ -1,0 +1,7 @@
+code: addressFrom, description: Your.Department@organization.com
+code: author, description: Network Zone Administrator
+code: greetings, description: Dear administrator,
+code: letterName, description: New message in Communication Tool
+code: message, description: A new message and/or update on an existing message has been sent to you. Please connect to your Network Zone in Alma and consult the message in the Communication Tool.
+code: sincerely, description: Best regards
+code: subject, description: New message in Communication Tool

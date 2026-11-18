@@ -1,0 +1,63 @@
+code: 490_series_statement, description: Mention de collection
+code: 830_series_uniform_title, description: Titre uniforme de collection
+code: Bcc, description: Aucun
+code: Cc, description: Aucun
+code: Dear_Publisher, description: Cher éditeur,
+code: additional_info_CO_line1, description: Nous n’avons pas encore reçu le ou les numéro(s) mentionné(s) ci-dessous. Merci de nous le(s) faire parvenir au plus tôt. 
+code: additional_info_CO_line10, description: EMPTY_STRING
+code: additional_info_CO_line11, description: EMPTY_STRING
+code: additional_info_CO_line12, description: EMPTY_STRING
+code: additional_info_CO_line13, description: EMPTY_STRING
+code: additional_info_CO_line14, description: EMPTY_STRING
+code: additional_info_CO_line15, description: EMPTY_STRING
+code: additional_info_CO_line16, description: EMPTY_STRING
+code: additional_info_CO_line17, description: EMPTY_STRING
+code: additional_info_CO_line18, description: EMPTY_STRING
+code: additional_info_CO_line19, description: EMPTY_STRING
+code: additional_info_CO_line2, description: EMPTY_STRING
+code: additional_info_CO_line20, description: EMPTY_STRING
+code: additional_info_CO_line3, description: EMPTY_STRING
+code: additional_info_CO_line4, description: EMPTY_STRING
+code: additional_info_CO_line5, description: EMPTY_STRING
+code: additional_info_CO_line6, description: EMPTY_STRING
+code: additional_info_CO_line7, description: EMPTY_STRING
+code: additional_info_CO_line8, description: EMPTY_STRING
+code: additional_info_CO_line9, description: EMPTY_STRING
+code: additional_info_OT_line1, description: Nous n’avons pas reçu de réponse à notre demande concernant le ou les exemplaire(s) ci-dessous et souhaitons nous assurer que vous l’avez bien reçue.
+code: additional_info_OT_line10, description: EMPTY_STRING
+code: additional_info_OT_line2, description: Si les exemplaires ne sont pas disponibles (p. ex. si la publication a été retardée, annulée, etc.), merci de nous en informer. 
+code: additional_info_OT_line3, description: EMPTY_STRING
+code: additional_info_OT_line4, description: EMPTY_STRING
+code: additional_info_OT_line5, description: EMPTY_STRING
+code: additional_info_OT_line6, description: EMPTY_STRING
+code: additional_info_OT_line7, description: EMPTY_STRING
+code: additional_info_OT_line8, description: EMPTY_STRING
+code: additional_info_OT_line9, description: EMPTY_STRING
+code: addressFrom, description: votre.departement@organisation.com
+code: author, description: Auteur
+code: claim, description: Avis de rappel
+code: delivery_type, description: Type de livraison
+code: department, description: Département des acquisitions
+code: frequency, description: fréquence
+code: last_received_date, description: Date du dernier exemplaire reçu
+code: letterName, description: Avis de rappel concernant le dépôt légal
+code: letterName_CO, description: Avis de rappel concernant le dépôt légal - Publication en série  
+code: letterName_OT, description: Avis de rappel concernant le dépôt légal - Monographie 
+code: material_type, description: Type de document
+code: mms_id, description: Identifiant MMS
+code: not_yet_arrived, description: Pas encore arrivé
+code: num_units_arrived, description: Nbre d'unités arrivées
+code: num_units_ordered, description: Nbre d'unités commandées
+code: order_date, description: Date de commande
+code: order_line_ref_num, description: Numéro de référence de ligne de commande
+code: publication_date, description: Date de publication
+code: publication_place, description: Lieu de publication
+code: publication_sequence, description: Séquence de publication
+code: publisher, description: Éditeur
+code: sincerely, description: Cordialement
+code: subject, description: Avis de rappel concernant le dépôt légal 
+code: title, description: Titre
+code: title_id, description: Identifiant du titre
+code: vendor_contact, description: Contact fournisseur
+code: vendor_note, description: Note fournisseur
+code: vendor_ref_num, description: Numéro de référence fournisseur
