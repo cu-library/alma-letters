@@ -1067,13 +1067,12 @@
 	
     <!-- Course Reserves signature and footer -->
     <xsl:template name="courseReservesSignature">
-        <tr>
-            <td>
-                Course Reserves, Access Services Department
-                <br/>
-                Carleton University Library
-            </td>
-        </tr>
+        <p>Sincerely,</p>
+	    <p>
+    	    Course Reserves, Access Services Department
+    	    <br/>
+    	    Carleton University Library
+	    </p>
     </xsl:template>
     
     <xsl:template name="courseReservesFooter">

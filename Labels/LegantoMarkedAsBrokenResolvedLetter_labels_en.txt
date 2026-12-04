@@ -1,0 +1,12 @@
+code: letterName, description: Broken link report - Resolved
+code: subject, description: Broken link report - Resolved
+code: addressFrom, description: LibraryServices@cunet.carleton.ca
+code: additional_info_1, description: EMPTY_STRING
+code: additional_info_2, description: EMPTY_STRING
+code: department, description: Fulfilment Department
+code: item, description: Item:
+code: list, description: List:
+code: reported_on, description: Reported on
+code: sincerely, description: Sincerely
+code: thank_you, description: Thank you for reporting a problem accessing an item on your resource list.
+code: view_in_leganto, description: View in Leganto

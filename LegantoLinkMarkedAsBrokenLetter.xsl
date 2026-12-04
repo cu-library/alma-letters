@@ -40,6 +40,16 @@
 				<div class="down-with-unnecessary-tables">
 			        <div class="messageArea">
     					<div class="messageBody">
+    					    <xsl:if test="notification_data/leganto_url  !=''">
+    					        <p>
+    					            <xsl:element name="a">
+								        <xsl:attribute name="href">
+									        <xsl:value-of select="notification_data/leganto_url" />
+								        </xsl:attribute>
+								        View citation in Leganto.
+							        </xsl:element>
+    					        </p>
+    					   </xsl:if>
     					    <table style="text-align:left;">
     					        <tr>
     					            <th>List:</th>
@@ -100,16 +110,6 @@
     					        </xsl:if>
 
     					    </table>
-    					    <xsl:if test="notification_data/leganto_url  !=''">
-    					        <p>
-    					            <xsl:element name="a">
-								        <xsl:attribute name="href">
-									        <xsl:value-of select="notification_data/leganto_url" />
-								        </xsl:attribute>
-								        View citation in Leganto.
-							        </xsl:element>
-    					        </p>
-    					   </xsl:if>
     					</div>
 				    </div>
 			    </div>

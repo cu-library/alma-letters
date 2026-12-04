@@ -12,7 +12,7 @@
 				<xsl:attribute name="lang">
 					<xsl:value-of select="notification_data/languages/string"/>
 				</xsl:attribute>
-			</xsl:if>
+			</xsl:if> 
 			<head>
 				<title>
 					<xsl:value-of select="notification_data/general_data/subject"/>
@@ -108,12 +108,7 @@
 								</td>
 							</tr>
 						</table>
-						<table>
-							<tr>
-								<td>Sincerely,</td>
-							</tr>
-							<xsl:call-template name="courseReservesSignature" />
-						</table>
+						<xsl:call-template name="courseReservesSignature" />
 					</div>
 				</div>
 				<!-- footer.xsl -->

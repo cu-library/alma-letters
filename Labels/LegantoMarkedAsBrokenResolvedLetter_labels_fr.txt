@@ -1,0 +1,12 @@
+code: letterName, description: Accès à l'exemplaire résolu
+code: subject, description: Accès à l'exemplaire résolu
+code: addressFrom, description: LibraryServices@cunet.carleton.ca
+code: additional_info_1, description: EMPTY_STRING
+code: additional_info_2, description: EMPTY_STRING
+code: department, description: Département de services aux usagers
+code: item, description: Exemplaire :
+code: list, description: Liste :
+code: reported_on, description: Signalé le
+code: sincerely, description: Cordialement
+code: thank_you, description: Nous vous remercions d'avoir signalé un problème d'accès à un exemplaire sur votre liste de ressources.
+code: view_in_leganto, description: Consulter dans Leganto
