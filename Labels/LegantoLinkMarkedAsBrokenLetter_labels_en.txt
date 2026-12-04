@@ -1,12 +1,12 @@
+code: addressFrom, description: lspsupport@cunet.carleton.ca
+code: subject, description: Broken Leganto link report
+code: letterName, description: Broken Leganto link report
 code: additional_info_1, description: EMPTY_STRING
 code: additional_info_2, description: EMPTY_STRING
-code: addressFrom, description: Your.Department@organization.com
 code: citation_id, description: Citation ID
 code: item, description: Item:
-code: letterName, description: Link was marked as broken in Leganto
 code: list, description: List:
 code: no_availability, description: There is no availability for this item
 code: reported_file, description: Issue was reported with file
 code: reported_link, description: Issue was reported with link
-code: subject, description: A link was marked as broken in Leganto
 code: view_in_leganto, description: View in Leganto
