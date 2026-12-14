@@ -71,6 +71,7 @@ code: requester_email, description: E-mail du demandeur
 code: requesting_library, description: Bibliothèque demandeuse
 code: requesting_library_address, description: Adresse de la bibliothèque demandeuse
 code: resource_sharing_request_id, description: Identifiant de demande PEB interne
+code: resource_type, description: Type de ressource
 code: return_date_bor, description: Date de retour pour l'emprunteur
 code: return_date_len, description: Date de retour pour le prêteur
 code: return_deadline, description: Date limite de retour

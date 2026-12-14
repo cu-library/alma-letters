@@ -220,12 +220,144 @@
 								<strong>Request type: </strong>
 								<xsl:value-of select="notification_data/request_type"/>
 							</p>
-							<xsl:if test="notification_data/request/note != ''">
+								<xsl:if test="notification_data/request/note != ''">
 								<p>
 									<strong>Request note: </strong>
 									<xsl:value-of select="notification_data/request/note"/>
 								</p>
 							</xsl:if>
+							
+							<!-- COURSE RESERVES DIGITIZATION DETAILS -->
+							<xsl:if test="notification_data/request/request_type = 'LIBRARY_PHYSICAL_DIGITIZATION'">
+							    <table>
+							        <th colspan="2" style="text-align: left;">Course Reserves digitization</th>
+							        <xsl:if test="notification_data/request/request_creator != ''">
+							            <tr>
+							                <td>
+							                    <strong>Requested by:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/request_creator" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/reading_list_name != ''">
+							            <tr>
+							                <td>
+							                    <strong>Reading list name:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/reading_list_name" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/chapter_article_author != ''">
+							            <tr>
+							                <td>
+							                    <strong>Chapter/article author:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/chapter_article_author" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/chapter_article_title != ''">
+							            <tr>
+							                <td>
+							                    <strong>Chapter/article title:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/chapter_article_title" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/volume != ''">
+							            <tr>
+							                <td>
+							                    <strong>Volume:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/volume" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/issue != ''">
+							            <tr>
+							                <td>
+							                    <strong>Issue:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/issue" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/part != ''">
+							            <tr>
+							                <td>
+							                    <strong>Part:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/part" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <xsl:if test="notification_data/request/publication_date != ''">
+							            <tr>
+							                <td>
+							                    <strong>Publication date:</strong>
+							                </td>
+							                <td>
+							                    <xsl:value-of select="notification_data/request/publication_date" />
+							                </td>
+							            </tr>
+							        </xsl:if>
+							        <!-- notification_data/request/pages only puts through the first two entries, 
+    							    so will have to manually code in the values -->
+    						        <xsl:if test="notification_data/request/pages != ''" >
+    						            <tr>
+    						                <td>
+    						                    <strong>Pages needed:</strong>
+    						                </td>
+    						                <td>
+    						                    <!-- these xsl:if statements need to be kept on the same line to avoid awkward spaces -->
+                						        <!-- SECTION 1 -->
+                						        <xsl:if test="notification_data/request/scan_from_page != ''"><xsl:value-of select="notification_data/request/scan_from_page" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page != ''">-<xsl:value-of select="notification_data/request/scan_to_page" /></xsl:if>
+                						        <!-- SECTION 2 -->
+                						        <xsl:if test="notification_data/request/scan_from_page2 != ''">, <xsl:value-of select="notification_data/request/scan_from_page2" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page2 != ''">-<xsl:value-of select="notification_data/request/scan_to_page2" /></xsl:if>
+                						        <!-- SECTION 3 -->
+                						        <xsl:if test="notification_data/request/scan_from_page3 != ''">, <xsl:value-of select="notification_data/request/scan_from_page3" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page3 != ''">-<xsl:value-of select="notification_data/request/scan_to_page3" /></xsl:if>
+                						        <!-- SECTION 4 -->
+                						        <xsl:if test="notification_data/request/scan_from_page4 != ''">, <xsl:value-of select="notification_data/request/scan_from_page4" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page4 != ''">-<xsl:value-of select="notification_data/request/scan_to_page4" /></xsl:if>
+                						        <!-- SECTION 5 -->
+                						        <xsl:if test="notification_data/request/scan_from_page5 != ''">, <xsl:value-of select="notification_data/request/scan_from_page5" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page5 != ''">-<xsl:value-of select="notification_data/request/scan_to_page5" /></xsl:if>
+                						        <!-- SECTION 6 -->
+                						        <xsl:if test="notification_data/request/scan_from_page6 != ''">, <xsl:value-of select="notification_data/request/scan_from_page6" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page6 != ''">-<xsl:value-of select="notification_data/request/scan_to_page6" /></xsl:if>
+                						        <!-- SECTION 7 -->
+                						        <xsl:if test="notification_data/request/scan_from_page7 != ''">, <xsl:value-of select="notification_data/request/scan_from_page7" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page7 != ''">-<xsl:value-of select="notification_data/request/scan_to_page7" /></xsl:if>
+                						        <!-- SECTION 8 -->
+                						        <xsl:if test="notification_data/request/scan_from_page8 != ''">, <xsl:value-of select="notification_data/request/scan_from_page8" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page8 != ''">-<xsl:value-of select="notification_data/request/scan_to_page8" /></xsl:if>
+                						        <!-- SECTION 9 -->
+                						        <xsl:if test="notification_data/request/scan_from_page9 != ''">, <xsl:value-of select="notification_data/request/scan_from_page9" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page9 != ''">-<xsl:value-of select="notification_data/request/scan_to_page9" /></xsl:if>
+                						        <!-- SECTION 10 -->
+                						        <xsl:if test="notification_data/request/scan_from_page10 != ''">, <xsl:value-of select="notification_data/request/scan_from_page10" /></xsl:if>
+                						        <xsl:if test="notification_data/request/scan_to_page10 != ''">-<xsl:value-of select="notification_data/request/scan_to_page10" /></xsl:if>
+    						                </td>
+    						            </tr>
+    						            
+    						        </xsl:if>
+							    </table>
+							</xsl:if>
+							<!-- END OF COURSE RESERVES DIGITIZATION DETAILS -->
+							
 						</div>
 						<table>
 							<tr>

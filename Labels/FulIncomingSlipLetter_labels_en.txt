@@ -71,6 +71,7 @@ code: requester_email, description: Requester Email
 code: requesting_library, description: Requesting Library
 code: requesting_library_address, description: Requesting Library Address
 code: resource_sharing_request_id, description: Resource sharing internal request id
+code: resource_type, description: Resource Type
 code: return_date_bor, description: Return Date Borrower
 code: return_date_len, description: Return Date Lender
 code: return_deadline, description: Return Deadline
