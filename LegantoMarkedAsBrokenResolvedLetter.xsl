@@ -67,9 +67,9 @@
     					    </table>
     					    <xsl:choose>
     					        <xsl:when test="notification_data/note_to_student!=''">
-    					                					        <p>
-    					            <xsl:value-of select="notification_data/note_to_student" />
-    					        </p>
+        					        <p>
+        					            <xsl:value-of select="notification_data/note_to_student" />
+        					        </p>
     					        </xsl:when>
     					        <xsl:otherwise>
     					            <p>This issue has been marked as resolved. 
@@ -77,11 +77,6 @@
     					            <xsl:call-template name="courseReservesEmail" />.</p>
     					        </xsl:otherwise>
     					    </xsl:choose>
-    					    <xsl:if test="notification_data/note_to_student!=''">
-    					        <p>
-    					            <xsl:value-of select="notification_data/note_to_student" />
-    					        </p>
-    					    </xsl:if>
     						<xsl:if test="notification_data/leganto_url  !=''">
     						    <p>
     						        <strong>
