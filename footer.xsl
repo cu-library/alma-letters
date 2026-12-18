@@ -1177,7 +1177,7 @@
 	    The template is set up to stay in the letters. The content gets removed/commented out when we're not closed for holiday. 
 	-->
 	<xsl:template name="holidayClosure">
-	    <!-- Note: the Library is closed for the holidays from 5pm December 23, reopening January 5. -->
+	    Note: the Library is closed for the holidays from 12:00 noon December 24. We reopen January 4 at 7:30am.
 	</xsl:template>
 	
 	<!-- LAX barcode template: fixes storage barcodes so that they are easier to parse. Works for Ful Resource Request Slip Letter and Ful Transit Slip Letter; not implemented in any others.  -->

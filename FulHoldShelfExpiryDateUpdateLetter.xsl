@@ -181,12 +181,12 @@
 												</xsl:if> 
 												You can pick it up at the 
 												<strong><xsl:value-of select="notification_data/request/assigned_unit_name"/></strong> 
-												or through our <xsl:call-template name="curbsideLink"/>. 
+												or through our <xsl:call-template name="curbsideLink"/>.
 												Please visit the library website for <xsl:call-template name="openingHours"/>.
 												<!-- 
 											        HOLIDAY CLOSURE TEMPLATE: used when we close for the holidays, but left in letter for 
 											        convenience.
-											        You can edit the template in footer.xsl 
+											        You can edit the template in footer.xsl
                                                 -->
 											    <strong><xsl:call-template name="holidayClosure"/></strong>
 											</p>
